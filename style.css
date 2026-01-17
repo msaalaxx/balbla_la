@@ -1,0 +1,77 @@
+/* Адаптивная галерея */
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.gallery-container img {
+    width: calc(16.666% - 10px);
+    height: 200px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .gallery-container img {
+        width: calc(50% - 10px);
+    }
+}
+
+/* Личный блог */
+.blog {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.blog h1, .blog p {
+    width: 200%;
+    max-width: 200px;
+}
+
+.blog a {
+    margin: 5px;
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.blog a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+.blog a:visited {
+    color: #9933cc;
+}
+
+/* Карточки товаров */
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    width: 300px;
+}
+
+.product-card .description {
+    color: #666;
+    font-size: 0.9em;
+    margin: 10px 0;
+}
+
+@media (min-width: 1024px) {
+    .products-container {
+        justify-content: space-between;
+    }
+
+    .product-card {
+        width: calc(33.333% - 20px);
+    }
+}
